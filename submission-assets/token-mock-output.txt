@@ -1,0 +1,9 @@
+Token Meme111111111111111111111111111111111111111 (mock)
+Name: MoonDoge (MOON)
+GT Score: 18.2 · Holders: 842
+Mint authority: yes · Freeze authority: yes
+Safety: 10/100 (Avoid)
+  ! GT Score very low (18.2) — high-risk token
+  ! Mint authority still live — supply can be inflated
+  ! Freeze authority still live — holdings can be frozen
+  ! Very few holders (842) — thin distribution

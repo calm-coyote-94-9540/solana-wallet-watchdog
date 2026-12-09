@@ -1,0 +1,25 @@
+Solana Wallet Watchdog — memo for 4uQeVj5tqViQh7yWWGStvkEG1Zmhx6uasJtWCJziofM
+Generated 2026-12-09 01:20 UTC · Data by CoinGecko API
+Mode: pro (mock wallet data — offline demo fixtures, not live)
+
+Total value: $1,452.63 across 3 holdings
+Realized PnL: $165.20 · Unrealized PnL: $55.30
+Biggest 24h mover: MOON +38.5%
+
+⚠ Concentration risk: SOL is 52% of the wallet
+
+Holdings:
+  - SOL: $752.63 (51.8%) · 24h -4.0% · safety 100/100 (Safe)
+  - USDC: $400.00 (27.5%) · 24h +0.0% · safety 100/100 (Safe)
+  - MOON: $300.00 (20.7%) · 24h +38.5% · safety 0/100 (Avoid)
+      ! GT Score very low (18.2) — high-risk token
+      ! Mint authority still live — supply can be inflated
+      ! Freeze authority still live — holdings can be frozen
+      ! Very few holders (842) — thin distribution
+      ! Thin liquidity ($12,000)
+
+Scores, labels and guidance are computed by Solana Wallet Watchdog and are not CoinGecko fields. Not financial advice.
+
+Onchain SOL balance (Solana RPC): 0.0024 SOL
+
+HTML brief saved: /home/hatch/workspace/earn-superteam/coingecko-agent/briefs/4uQeVj5tqViQ.html

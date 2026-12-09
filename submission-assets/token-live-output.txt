@@ -1,0 +1,21 @@
+Token EnqvEGP3e6ixoFfSgYQ5RsfbpGyVqRBQgsGfoPrPpump
+Live price data: {
+  "data": {
+    "id": "b8cb0f34-103a-4afe-b69e-67b09947d00c",
+    "type": "simple_token_price",
+    "attributes": {
+      "token_prices": {
+        "EnqvEGP3e6ixoFfSgYQ5RsfbpGyVqRBQgsGfoPrPpump": "0.00000198733227391154755860520522444531007677766492176258110912815304"
+      },
+      "market_cap_usd": {
+        "EnqvEGP3e6ixoFfSgYQ5RsfbpGyVqRBQgsGfoPrPpump": null
+      }
+    }
+  }
+}
+Name: Idle-Grind ($Grind)
+GT Score: 48 · Holders: 180
+Mint authority: no · Freeze authority: no
+Safety: 60/100 (Watch)
+  ! GT Score low (48)
+  ! Very few holders (180) — thin distribution
